@@ -1,6 +1,7 @@
 # Here are the list of all status code being use on the system.
 
-* 101 - login successful
+* 100 - login successful
+* 101 - wrong username & password
 * 102 - Inactive user account
 * 103 - reset account
 * 104 - using temporary password
