@@ -10,3 +10,6 @@
 * 107 - expired token
 * 108 - unlock account
 * 500 - Internal Server Error
+
+#Here are the list of all HTTP CODES errors.
+https://www.restapitutorial.com/httpstatuscodes.html
