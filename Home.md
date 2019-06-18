@@ -17,3 +17,5 @@ PARKIT is a parking space booking application.
 * https://packagist.org/ : Composer Package Repository
 * https://laravel.com/docs/5.2/ : Laravel 5.2 Documentation
 * https://github.com/tymondesigns/jwt-auth/wiki : JWT Auth Wiki
+* https://pusher.com/ : Pusher Notification Client
+* https://www.php.net/manual/en/index.php : PHP Documentation
