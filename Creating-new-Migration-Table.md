@@ -32,7 +32,7 @@ This function is designed to create your table. you can design your table here.
 >     `}`
 
 This function is designed to drop your table.
-`public function down()`
+> `public function down()`
 >     `{`
 >         `Schema::drop('vehicles');`
 >     `}`
