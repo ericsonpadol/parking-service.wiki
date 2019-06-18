@@ -12,3 +12,6 @@ PARKIT is a parking space booking application.
 * tymon/jwt-auth@^0.5.12 _*authentication middleware.*_
 * guzzlehttp/guzzle@6.3.2 _*this dependecy handles the http request.*_
 
+### Useful Links
+* https://packagist.org/ : Composer Package Repository
+* https://laravel.com/docs/5.2/ : Laravel 5.2 Documentation
