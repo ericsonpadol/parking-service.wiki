@@ -91,7 +91,12 @@ Follow the procedure on this link, https://help.github.com/en/articles/connectin
 `composer install`
 _It will install all project dependencies._
 
-8. After successful installation, Run your Apache web host and mysql database.
+8. After successful installation, Run your Apache web host and mysql database, also run this command to generate an application key.
+
+`php artisan key:generate`
+
+Copy the key and paste it on your **.env** file.
+Update this parameter `APP_KEY=`
 
 9. After successful startup, Setup your database by running this command.
 `php artisan migrate`
