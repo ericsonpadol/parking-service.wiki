@@ -96,6 +96,8 @@ _It will install all project dependencies._
 9. After successful startup, Setup your database by running this command.
 `php artisan migrate`
 
+**NOTE: Please make sure you created a database and it is setup on the environment variable.**
+
 10. After a successful database migration, you can run the seeders to populate the db with mock data.
 `php artisan db:seed`
 
