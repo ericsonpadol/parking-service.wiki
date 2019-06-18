@@ -11,6 +11,7 @@ PARKIT is a parking space booking application.
 * stevenmaguire/laravel-middleware-csp@0.1.1 _*this dependency is the one that is handling the cors.*_
 * tymon/jwt-auth@^0.5.12 _*authentication middleware.*_
 * guzzlehttp/guzzle@6.3.2 _*this dependecy handles the http request.*_
+* nesbot/carbon@^1.37 _*this dependency handles the date modicfication and formatting.*_
 
 ### Useful Links
 * https://packagist.org/ : Composer Package Repository
