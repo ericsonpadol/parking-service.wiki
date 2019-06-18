@@ -1,3 +1,0 @@
-# Use Case Documentation
-
-https://docs.google.com/document/d/1UITLjakdtS1URbeM6AZ89BJp3Jv-r9bwDW1msvqwFik/edit?fbclid=IwAR01GJ3gg8PdqMYXXW4X494guMn_ToqniyXon6bUzLL9M66dUJLrSz46b4U
