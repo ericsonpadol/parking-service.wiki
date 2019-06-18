@@ -10,3 +10,6 @@ Requirements:
 
 Tools:
 1. IDE (preferred Visual Studio Code, Netbeans or Sublime).
+* * https://netbeans.org/
+* * https://code.visualstudio.com/
+* * https://www.sublimetext.com/
