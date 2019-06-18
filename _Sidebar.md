@@ -1,1 +1,2 @@
 1. [Homepage](https://github.com/ericsonpadol/parking-service/wiki/A.-PARKIT-Backend-Service-Homepage)
+2. [Installation Guide](https://github.com/ericsonpadol/parking-service/wiki/Installation-:-Local-Development-Setup)
