@@ -36,7 +36,7 @@ https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/5.6.32/
 
 Follow the installation wizard.
 
-2. Install **GIT **https://git-scm.com/downloads, follow the installation wizard
+2. Install **GIT** https://git-scm.com/downloads, follow the installation wizard
 
 3. Install **Composer** 
 https://getcomposer.org/
