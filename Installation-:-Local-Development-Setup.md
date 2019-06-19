@@ -1,4 +1,4 @@
-# Installation
+# Setup & Requirements
 
 For Local Development Setup
 
