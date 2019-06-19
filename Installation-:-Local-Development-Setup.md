@@ -27,7 +27,7 @@ Tools:
 * https://www.gitkraken.com/
 * https://desktop.github.com/
 
-#Installation
+# Installation
 
 1. Set your local environment.
 * Download and install **XAMPP** https://www.apachefriends.org/download.html, (please use either 7.1.30 / PHP 7.1.30 or 5.6.32)
