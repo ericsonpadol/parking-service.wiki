@@ -1,6 +1,6 @@
 # How to create new migration table.
 
-We can the artisan migration, so laravel can create database table for us complete with indexes, foreign keys and relations.
+We can use the artisan migration, so laravel can create the database table for us complete with indexes, foreign keys and relations.
 
 To do this, run this command.
 
@@ -8,7 +8,7 @@ To do this, run this command.
 
 _C:\www\htdocs\parking-service\database\migrations_ if you will go on that path you will notice it will create your migration file.
 
-it will create to functions for your migration
+it will create 2 functions for your migration.
 
 This function is designed to create your table. you can design your table here.
 > `public function up()`
